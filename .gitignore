@@ -1,0 +1,36 @@
+# Build and packaging outputs
+/build/
+/out/
+/dist/
+
+# Temporary and intermediate artifacts
+/tmp/
+
+# Java compiled files and logs
+*.class
+*.jar
+*.war
+*.ear
+*.log
+hs_err_pid*
+replay_pid*
+
+# Application runtime data
+.libra-circulate/
+
+# Python cache (for helper scripts)
+__pycache__/
+*.py[cod]
+
+# IDE and editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
